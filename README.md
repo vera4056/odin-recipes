@@ -1,2 +1,3 @@
 # odin-recipes
-website with recipies to cook 
+
+This is my first project to practice for building a website with some recipes for cooking food
